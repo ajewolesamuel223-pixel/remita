@@ -1,0 +1,438 @@
+body{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-family: calibri;
+}
+
+#parent{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgb(244, 241, 241);
+
+}
+#ima{
+    position: absolute;
+    height: 100%;
+    width: 50%;
+    background-color: rgba(222, 220, 220, 0);
+    
+}
+#text{
+    position: absolute;
+    height: 100%;
+    width: 50%;
+    margin-left: 49%;
+    background-color: rgba(222, 220, 220, 0.068);
+    top: 0%;
+    right: 0%;
+}
+.overlay{
+position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.705);
+}
+ .one{
+    position: absolute;
+    background-size:cover;
+    background-position-x: -200px;
+    width: 880px;
+    opacity: 0.05;
+ }
+ .two{
+    position: absolute;
+    margin-left: 10%;
+    margin-top: 4%;
+ }
+ .three{
+    position: absolute;
+    margin-left: 20%;
+    margin-top: 36%;
+    font-size: 55px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 0.8;
+    color: rgb(65, 62, 62);
+ }
+ .four{
+    position: absolute;
+    margin-top:69% ;
+    margin-left: 20%;
+    padding: 15px;
+    width: 40%;
+    background-color: rgb(235, 87, 33);
+    color: white;
+    border: none;
+    border-radius: 25px;
+
+ }
+ .five{
+    position: absolute;
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(55, 54, 54);
+    margin-top: 4%;
+ }
+ .six{
+    position: absolute;
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(55, 54, 54);
+    margin-top: 4%;
+    margin-left: 15%;
+ }
+ .seven{
+    position: absolute;
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(55, 54, 54);
+    margin-top: 4%;
+    margin-left: 30%;
+ }
+ #log{
+    position: absolute;
+    width: 10%;
+    background-color: rgba(192, 192, 192, 0.41);
+    border-radius: 20px;
+    
+ }
+ #log{
+   position: absolute;
+   width:120px ;
+   background-color: #d1cccc94;
+   height: 30px;
+   margin-left: 49%;
+   border-radius: 20px; 
+  padding: 5px;
+  margin-top: 3%;
+   
+ }
+ .sec{
+   position: absolute;
+   margin-top: 2%;
+   margin-left: 18%;
+   width: 17%;
+ }
+ .log{
+   position: absolute;
+   margin-left: 36%;
+   margin-top: 4%;
+   font-weight: 600;
+   color: black;
+   font-size: 16px;
+ }
+ #sig{
+   position: absolute;
+   width:130px ;
+   background-color: #d1cccc94;
+   height: 30px;
+   margin-left: 70%;
+   border-radius: 20px; 
+  padding: 5px;
+  margin-top: 3%;
+ }
+ .up{
+   position: absolute;
+   margin-left: 18%;
+   margin-top: 3%;
+   font-weight: 600;
+   color: black;
+   font-size: 16px;
+ }
+ .sign{
+   position: absolute;
+   margin-left: 36%;
+   margin-top: 4%;
+   font-weight: 600;
+   color: black;
+   font-size: 16px;
+ }
+ .menu{
+   position: absolute;
+   margin-left: 92%;
+   margin-top:3.5% ;
+   font-size:23px;
+ }
+ .eight{
+   position: absolute;
+   width: 500px;
+   margin-top: 20%;
+   margin-left: 20%;
+   border: 1px solid rgb(214, 213, 213);
+   border-radius: 20px;
+   padding: 3px;
+   height: 40px;
+   text-align: center;
+   outline: none;
+ }
+
+ #buy{
+   position: absolute;
+   height: 100px;
+   width: 85px;
+   background-color: rgba(254, 253, 253, 0.404);
+   margin-top: 35%;
+   margin-left: 20%;
+   box-shadow: 0px 0px,50px,50px, rgba(251, 250, 250, 0.92);
+   border-radius: 5%;
+
+ }
+ .buy{
+   position: absolute;
+   margin-top: 15%;
+   margin-left: 35%;
+   border-radius: 100%;
+   width: 33%;
+ }
+ .air{
+   position: absolute;
+   margin-top: 70%;
+   font-size: 12.5px;
+   margin-left: 17%;
+ }
+#data{
+  position: absolute;
+   height: 100px;
+   width: 85px;
+   background-color: rgba(254, 253, 253, 0.404);
+   margin-left: 160%;
+   box-shadow: 0px 0px,50px,50px, rgba(251, 250, 250, 0.92);
+   border-radius: 5%;
+}
+.data{
+   position: absolute;
+   margin-top: 10%;
+   margin-left: 35%;
+   border-radius: 100%;
+   width: 33%;
+}
+.dat{
+  position: absolute;
+   margin-top: 70%;
+   font-size: 12.5px;
+   margin-left: 17%;
+}
+#elect{
+  position: absolute;
+   height: 100px;
+   width: 85px;
+   background-color: rgba(254, 253, 253, 0.404);
+   margin-left: 325%;
+   box-shadow: 0px 0px,50px,50px, rgba(251, 250, 250, 0.92);
+   border-radius: 5%;
+
+}
+.elect{
+  position: absolute;
+   margin-top: 10%;
+   margin-left: 35%;
+   border-radius: 100%;
+   width: 25%;
+}
+.elec{
+  position: absolute;
+   margin-top: 70%;
+   font-size: 11px;
+   margin-left: 17%;
+}
+#cable{
+  position: absolute;
+   height: 100px;
+   width: 85px;
+   background-color: rgba(254, 253, 253, 0.404);
+   margin-left: 150%;
+   box-shadow: 0px 0px,50px,50px, rgba(251, 250, 250, 0.92);
+   border-radius: 5%;
+}
+.cable{
+  position: absolute;
+   margin-top: 20%;
+   margin-left: 35%;
+   border-radius: 100%;
+   width: 33%;
+}
+.tv{
+   position: absolute;
+   margin-top: 70%;
+   font-size: 15px;
+   margin-left: 17%;
+}
+#water{
+  position: absolute;
+   height: 100px;
+   width: 85px;
+   background-color: rgba(254, 253, 253, 0.404);
+   margin-top:170%;
+   box-shadow: 0px 0px,50px,50px, rgba(251, 250, 250, 0.92);
+   border-radius: 5%;
+}
+.water{
+  position: absolute;
+   margin-top: 15%;
+   margin-left: 33%;
+   border-radius: 100%;
+   width: 35%;
+ }
+.wate{
+  position: absolute;
+   margin-top: 70%;
+   font-size: 15px;
+   margin-left: 15%;
+}
+#state{
+   position: absolute;
+   height: 100px;
+   width: 85px;
+   background-color: rgba(254, 253, 253, 0.404);
+   box-shadow: 0px 0px,50px,50px, rgba(251, 250, 250, 0.92);
+   border-radius: 5%;
+   margin-top: 170%;
+}
+.state{
+   position: absolute;
+   margin-top: 15%;
+   margin-left: 33%;
+   border-radius: 100%;
+   width: 30%;
+}
+.tsa{
+    position: absolute;
+   margin-top: 70%;
+   font-size: 13px;
+   margin-left: 15%;
+}
+#bills{
+  position: absolute;
+   height: 100px;
+   width: 85px;
+   background-color: rgba(254, 253, 253, 0.404);
+   box-shadow: 0px 0px,50px,50px, rgba(251, 250, 250, 0.92);
+   border-radius: 5%;
+    margin-top: 170%;
+}
+.bills{
+  position: absolute;
+   margin-top: 15%;
+   margin-left: 35%;
+   border-radius: 100%;
+   width: 25%;
+}
+.pur{
+   position: absolute;
+   margin-top: 70%;
+   font-size: 13px;
+   margin-left: 27%;
+}
+#tax{
+   position: absolute;
+   height: 100px;
+   width: 85px;
+   background-color: rgba(254, 253, 253, 0.404);
+   box-shadow: 0px 0px,50px,50px, rgba(251, 250, 250, 0.92);
+   border-radius: 5%;
+   margin-top: 170%;
+}
+.tax{
+   position: absolute;
+   margin-top: 20%;
+   margin-left: 35%;
+   border-radius: 100%;
+   width: 30%;
+}
+.ta{
+    position: absolute;
+   margin-top: 70%;
+   font-size: 13px;
+   margin-left: 30%;
+}
+#salary{
+    position: absolute;
+   height: 100px;
+   width: 85px;
+   background-color: rgba(254, 253, 253, 0.404);
+   margin-top:180%;
+   box-shadow: 0px 0px,50px,50px, rgba(251, 250, 250, 0.92);
+   border-radius: 5%;
+}
+.salary{
+   position: absolute;
+   margin-top: 15%;
+   margin-left: 33%;
+   border-radius: 100%;
+   width: 31%;
+}
+.sala{
+   position: absolute;
+   margin-top: 70%;
+   font-size: 11px;
+   margin-left: 15%;
+}
+#receipt{
+    position: absolute;
+   height: 100px;
+   width: 85px;
+   background-color: rgba(254, 253, 253, 0.404);
+   box-shadow: 0px 0px,50px,50px, rgba(251, 250, 250, 0.92);
+   border-radius: 5%;
+   margin-top: 350%;
+}
+.receipt{
+    position: absolute;
+   margin-top: 20%;
+   margin-left: 33%;
+   border-radius: 100%;
+   width: 28%;
+}
+.resend{
+   position: absolute;
+   margin-top: 70%;
+   font-size: 11.5px;
+   margin-left: 15%;
+}
+#order{
+   position: absolute;
+   height: 100px;
+   width: 85px;
+   background-color: rgba(254, 253, 253, 0.404);
+   box-shadow: 0px 0px,50px,50px, rgba(251, 250, 250, 0.92);
+   border-radius: 5%;
+    margin-top: 350%;
+}
+.order{
+   position: absolute;
+   margin-top: 15%;
+   margin-left: 35%;
+   border-radius: 100%;
+   width: 20%;
+}
+.stand{
+   position: absolute;
+   margin-top: 70%;
+   font-size: 14px;
+   margin-left: 20%;
+}
+#waec{
+    position: absolute;
+   height: 100px;
+   width: 85px;
+   background-color: rgba(254, 253, 253, 0.404);
+   box-shadow: 0px 0px,50px,50px, rgba(251, 250, 250, 0.92);
+   border-radius: 5%;
+    margin-top: 350%;
+}
+.waec{
+    position: absolute;
+   margin-top: 20%;
+   margin-left: 35%;
+   border-radius: 100%;
+   width: 25%;
+}
+.bu{
+   position: absolute;
+   margin-top: 70%;
+   font-size: 13px;
+   margin-left: 30%;
+}
